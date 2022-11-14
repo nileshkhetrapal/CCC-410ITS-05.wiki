@@ -9,3 +9,9 @@ https://github.com/nileshkhetrapal/CCC-410ITS-05/blob/main/Capstone%20Mindmap.pd
 
 Link to sources:
 https://github.com/nileshkhetrapal/CCC-410ITS-05/wiki/Sources
+
+Link to the updated readme with Video:
+https://github.com/nileshkhetrapal/CCC-410ITS-05/blob/main/README.md
+
+Link to the release:
+https://github.com/nileshkhetrapal/CCC-410ITS-05/releases/tag/Alpha1
