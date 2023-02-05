@@ -1,4 +1,4 @@
-'''
+```
 import os
 import zipfile
 import numpy as np
@@ -49,7 +49,7 @@ def process_directory(directory):
 
 # Example usage
 process_directory("/workspaces/codespaces-blank/10dma/malware-sample-library-master/Ransomeware")
-'''
+```
 This code implements a malware analysis tool that uses spectrogram visualizations to analyze binary files. The code performs the following tasks:
 
 Opening and reading binary files into a bytearray
